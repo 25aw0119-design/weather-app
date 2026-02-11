@@ -1,0 +1,129 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Roboto", "Helvetica Neue", Arial, sans-serif;
+  background: linear-gradient(160deg, #8abee5 100%, #195f80 30%);
+  min-height: 100vh;
+  width: 90%;
+  margin: 0 auto;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+  backdrop-filter: blur(10px);
+  padding: 20px;
+}
+
+.weather-card {
+  min-height: 40vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+}
+
+.weather-card-title {
+  font-size: 36px;
+  font-weight: 700;
+  color: #ffffff;
+}
+.weather-card-description {
+  font-size: 12px;
+  font-weight: bolder;
+  background-color: #ffee00;
+  border-radius: 20px;
+  border-style: dotted;
+  padding: 6px;
+  color: #7d7d7d;
+}
+
+h2 {
+  font-size: 22px;
+  font-weight: 600;
+  color: #2d3748;
+  margin-bottom: 16px;
+  text-align: center;
+}
+
+.loading {
+  text-align: center;
+  padding: 40px 0;
+  color: #667eea;
+  font-size: 16px;
+  animation: pulse 1.5s ease-in-out infinite;
+}
+
+
+.error {
+  background: #fed7d7;
+  color: #c53030;
+  padding: 16px;
+  border-radius: 12px;
+  text-align: center;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.weather-info {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  border-radius: 16px;
+  text-align: center;
+  box-shadow: 0 4px 16px rgba(102, 126, 234, 0.3);
+  min-height: 50vh;
+}
+
+.weather-info h2 {
+  font-size: 42px;
+  color: rgb(255, 255, 255);
+  padding: 25px;
+  margin: 0 auto;
+  font-size: 20px;
+}
+
+.weather-details {
+  height: 300px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 30px;
+  color: #9bdaff;
+  line-height: 1.8;
+  font-weight: 500;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+  backdrop-filter: blur(10px);
+}
+.weather-item{
+  display: flex;
+    justify-content: space-between;
+  align-items:flex-start;
+  text-align: left;
+  gap: 30px;
+}
+
+
+@media (max-width: 375px) {
+  body {
+    padding: 12px;
+  }
+
+  .weather-container {
+    padding: 24px 20px;
+    border-radius: 20px;
+  }
+
+  h1 {
+    font-size: 32px;
+  }
+
+  h2 {
+    font-size: 18px;
+  }
+
+
+}
+
+
